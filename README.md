@@ -50,3 +50,10 @@ Contributions are welcome! Please submit pull requests with any improvements or 
 
 **License**
 This project is licensed under the MIT License.
+
+**Repository Layout**
+* `notebooks/` – `Customer-Churn.ipynb`, the analysis and model notebook
+* `data/` – `Telco-Customer-Churn.csv` and `churn_cleaned` (the cleaned dataset saved as a pandas pickle)
+* `reports/` – `Churn_Analytics.html` (exported notebook), `Insights.pdf` and the `Customer Churn.pptx` deck
+
+Each folder also has a `category/<folder>` branch for work on that part before merging into `main`.
